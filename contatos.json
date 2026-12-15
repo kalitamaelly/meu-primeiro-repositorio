@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Ana Silva",
+    "telefone": "48999991234",
+    "cidade": "Florianópolis"
+  },
+  {
+    "nome": "João Souza",
+    "telefone": "48988885678",
+    "cidade": "São José"
+  },
+  {
+    "nome": "Maria Oliveira",
+    "telefone": "48977770000",
+    "cidade": "Florianópolis"
+  },
+  {
+    "nome": "Pedro Santos",
+    "telefone": "48966661234",
+    "cidade": "Palhoça"
+  }
+]
