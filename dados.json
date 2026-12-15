@@ -1,0 +1,27 @@
+[
+  {
+    "nome": "Ana Silva",
+    "nota1": 8.5,
+    "nota2": 9.0
+  },
+  {
+    "nome": "João Souza",
+    "nota1": 6.0,
+    "nota2": 5.5
+  },
+  {
+    "nome": "Maria Oliveira",
+    "nota1": 9.9,
+    "nota2": 10.0
+  },
+  {
+    "nome": "Pedro Santos",
+    "nota1": 7.0,
+    "nota2": 6.0
+  },
+  {
+    "nome": "Lucas Costa",
+    "nota1": 5.0,
+    "nota2": 6.0
+  }
+]
