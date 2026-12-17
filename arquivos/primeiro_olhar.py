@@ -42,6 +42,17 @@ canais = base["canal"].unique()
 print(canais)
 
 # 7. Observações da análise
-# OBSERVAÇÃO 1: Verifique quantas linhas e colunas a tabela possui.
-# OBSERVAÇÃO 2: Identifique quais colunas possuem valores nulos e em qual proporção.
-# OBSERVAÇÃO 3: Observe os canais de venda disponíveis e verifique se existem duplicados.
+
+# OBSERVAÇÃO 1:
+# A tabela possui 687 linhas e 12 colunas após o merge.
+# Todas as informações dos produtos foram associadas aos pedidos.
+
+# OBSERVAÇÃO 2:
+# A coluna tempo_entrega_min possui aproximadamente 82,68% de valores nulos.
+# As colunas id_cliente e avaliacao também apresentam valores ausentes.
+
+# OBSERVAÇÃO 3:
+# Foram encontrados 12 registros duplicados.
+# A coluna canal apresenta inconsistências de escrita, como App, APP e app,
+# que podem representar o mesmo canal de venda.
+
